@@ -1,7 +1,7 @@
 import { applyMirror, downloadCoverLocally } from "./cover.mjs";
 
 // const BANGUMI_API_BASE = "https://api.bgm.tv";
-const BANGUMI_API_BASE = "https://api.bangumi.lat";
+const BANGUMI_API_BASE = "https://api.bgm.lat";
 const USER_AGENT = "Shirone/1.0 (https://github.com/shirone; AnimeSync)";
 // lain.bgm.tv 图片下载用浏览器 UA（与 API 请求的标识 UA 区分）
 const IMAGE_USER_AGENT =
