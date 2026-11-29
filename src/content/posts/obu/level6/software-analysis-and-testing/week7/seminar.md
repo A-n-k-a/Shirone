@@ -9,13 +9,13 @@ category: "Software Analysis and Testing"
 draft: false
 pinned: false
 lang: en
----# 
+---
 
 ## Task 1: Install JUnit plug-in and package
 
 Here we explore two ways to set up these JUnit and Hamcrest-Core Libraries.
 
-1. Install JUnit plug-in  and package
+1. Install JUnit plug-in and package
     - Check whether your IDEA has the JUnit plug-in installed (Click Settings button, see below picture)
 
 ![](img/Pasted_image_20261117202531.png)
