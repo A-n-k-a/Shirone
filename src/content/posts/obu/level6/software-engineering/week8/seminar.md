@@ -2,7 +2,7 @@
 title: "Week 8 Exercise: Software Quality Models and Metrics"
 published: 2026-11-24
 publishedAt: 2026-11-24T09:45:00+08:00
-description: "TThe practical questions are intended to give an exercise on the software quality models and metrics."
+description: "The practical questions are intended to give an exercise on the software quality models and metrics."
 image: "./149478541.png"
 tags: ["Practical", "Software Architecture", "Software Quality Models", "Software Metrics"]
 category: "Software Engineering"
