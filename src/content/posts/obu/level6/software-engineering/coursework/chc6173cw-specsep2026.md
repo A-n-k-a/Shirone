@@ -81,7 +81,7 @@ The team must meet regularly (for example, at least once a week) on fixed days a
 Each member of the coursework team must be responsible for the development of one of the following subsystems:
 1. *AutoCare-Owner*: A subsystem for vehicle owners to register, book services, track repair status, and make payments.
 2. *AutoCare-Workshop*: A subsystem for mechanics to manage diagnostics, repairs, and service updates.
-3. *AutoCare-ServiceDesk*: A subsystem for mechanics to manage diagnostics, repairs, and service updates.
+3. *AutoCare-ServiceDesk*: A subsystem for service advisors to handle bookings, customer communication, and scheduling.
 4. *AutoCare-Inventory*: A subsystem for parts suppliers to manage spare parts, stock levels, and orders.
 
 ***Note:*** The members of the team should work on different subsystems, while the whole team should develop a coherent system where the subsystems interact with each other.
@@ -106,7 +106,7 @@ In this task, you will work as a software architect to produce an ***Architectur
 
 ***Note****:*  
 a. *You should specify the architectural designs in the UML component diagrams with a set of component nodes to represent microservices and a set of interfaces to represent the connectors between them.*  
-b. *The components and connectors, including their methods and parameters, should be specified in a textual documentation to define their functionalities and meanings.*  
+b. *For Task 2(b), the team should provide textual documentation specifying the components and connectors, including their methods and parameters, to define their functionalities and meanings.*  
 c. *In this part of the design, you are not required to give the internal structure of the components and connectors.*  
 
 ### Task 3: Software Detailed Design (20 Marks)
@@ -129,7 +129,7 @@ In this task, you will work as a software quality engineer to develop a ***Softw
 
 (a) *Unit test plan* (15 Marks, Individual effort): You should select one microservice in your subsystem to develop a unit test plan.  
 ***Note***:  
-a. *The unit test plan should aim at adequate testing of the same component (i.e. one microservice) that you have developed the structural model in Task 3(b).*  
+a. *The unit test plan should adequately test the same component (i.e. one microservice) modelled in the Task 3(a) Class Diagram.*  
 b. *It should include a set of test cases that adequately cover all services and corresponding responses of the selected microservice.*  
 
 (b) *System test plan* (15 Marks, Individual effort): You should select one use case to develop a system test plan.  
@@ -154,7 +154,7 @@ Each group should submit one compressed (zip) file that contains a set of files 
 | ------------------------------------------------------- | ---------- | ------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | CHC6173\_CW\_<span style="color: red">Gxx</span>.zip    | Zip file   | CHC6173\_CW\_<span style="color: red">G01</span>.zip    | The zip file should contain all the files of the coursework submission, where <span style="color: red">Gxx</span> is your coursework group number.                                                                                                                                                                                                                       |
 | Cover\_<span style="color: red">Gxx</span>.pdf          | PDF        | Cover\_<span style="color: red">G01</span>.pdf          | The standard group coursework cover page.                                                                                                                                                                                                                                                                                                                                |
-| TeamPart\_<span style="color: red">Gxx</span>.pdf       | PDF        | TeamPart\_<span style="color: red">G01</span>.pdf       | It should contain the work of Task 2(a), i.e. the architectural design of the whole system, including the UML component model and the textual documentation of the design.                                                                                                                                                                                               |
+| TeamPart\_<span style="color: red">Gxx</span>.pdf       | PDF        | TeamPart\_<span style="color: red">G01</span>.pdf       | It should contain the work of Task 2(b), i.e. the architectural design of the whole system, including the UML component model and the textual documentation of the design.                                                                                                                                                                                               |
 | Member\_<span style="color: red">Gxx_StdNum1</span>.pdf | PDF        | Member\_<span style="color: red">G01_1900001</span>.pdf | The work of student <span style="color: red">1900001</span>, including one UML use case diagram, one UML activity diagram, one architectural design of the subsystem in UML component diagram, one UML class diagram for one component of the subsystem, one UML sequence diagram for the same component of the subsystem, one unit test plan, and one system test plan. |
 | Member\_<span style="color: red">Gxx_StdNum2</span>.pdf | PDF        | Member\_<span style="color: red">G01_1900002</span>.pdf | The work of student <span style="color: red">1900002</span>; _See above._                                                                                                                                                                                                                                                                                                |
 | Member\_<span style="color: red">Gxx_StdNum3</span>.pdf | PDF        | Member\_<span style="color: red">G01_1900003</span>.pdf | The work of student <span style="color: red">1900003</span>; _See above._                                                                                                                                                                                                                                                                                                |

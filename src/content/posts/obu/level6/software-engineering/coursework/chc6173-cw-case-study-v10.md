@@ -27,17 +27,20 @@ A software company, **AutoSoft Ltd**, has decided to develop a system called **A
 
 This document defines the functional requirements of the system. The remainder of the document is organized as follows. Section 2 describes the targeted user types. Section 3 outlines the key design features. Section 4 provides the functional requirements grouped by user type.
 
-## 2. Types of Targeted Users 
+## 2. Types of Targeted Users
 
 The main types of users of the system will be:
+
 1. *Vehicle Owners – Customers who book services, track repairs, and manage their vehicles.*
 2. *Mechanics – Staff who diagnose, repair, and update service tasks.*
 3. *Service Advisors – Staff who manage bookings, communicate with customers, and coordinate services.*
 4. *Parts Suppliers – External or internal staff responsible for providing and managing spare parts.*
 <a id="_Ref177389978"></a>
+
 ## 3. Key Design Features
 
 The *AutoCare* system consists of the following subsystems; all connected to services running on the cloud:
+
 1. *AutoCare-Owner: A subsystem for vehicle owners to register, book services, track repair status, and make payments.*
 2. *AutoCare-Workshop: A subsystem for mechanics to manage diagnostics, repairs, and service updates.*
 3. *AutoCare-ServiceDesk: A subsystem for service advisors to handle bookings, customer communication, and scheduling.*
@@ -59,7 +62,7 @@ The *AutoCare* system consists of the following subsystems; all connected to ser
 **FR-M-1: View Assigned Tasks**. The system should allow mechanics to view assigned service and repair tasks.  
 **FR-M-2: Update Repair Status.** The system should enable mechanics to update the progress of repairs (e.g. pending, in progress, completed).  
 **FR-M-3: Request Parts.** The system should enable mechanics to request required spare parts for repairs.  
-**FR-M-4: Record Completed Work.** The system should support librarians in assisting members with resource searches.  
+**FR-M-4: Record Completed Work.** The system should allow mechanics to log completed tasks and labour details.  
 **FR-M-5: Authentication.** The system should allow authorized mechanics to log in/out to the workshop dashboard.  
 
 ### 4.3 *Requirements of Service Advisors*
@@ -78,4 +81,4 @@ The *AutoCare* system consists of the following subsystems; all connected to ser
 **FR-PS-4: Manage Supplier Orders.** The system should support placing and tracking orders to external suppliers.  
 **FR-PS-5: Authentication.** The system should allow authorized parts suppliers to log in/out to the inventory system.  
 
-Source: [chc6173-cw-case-study-v10.docx](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fvle.zycdut.net%2Fsites%2Fstudent.zy.cdut.edu.cn%2Ffiles%2Fattachments%2Fchc6173-cw-case-study-v10.docx&wdOrigin=BROWSELINK)
+Source: [chc6173-cw-case-study-v11.docx](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fvle.zycdut.net%2Fsites%2Fstudent.zy.cdut.edu.cn%2Ffiles%2Fattachments%2Fchc6173-cw-case-study-v11.docx)
