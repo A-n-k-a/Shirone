@@ -35,7 +35,6 @@ The main types of users of the system will be:
 2. *Mechanics – Staff who diagnose, repair, and update service tasks.*
 3. *Service Advisors – Staff who manage bookings, communicate with customers, and coordinate services.*
 4. *Parts Suppliers – External or internal staff responsible for providing and managing spare parts.*
-<a id="_Ref177389978"></a>
 
 ## 3. Key Design Features
 
